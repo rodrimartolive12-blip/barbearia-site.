@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Barbearia Prime Studio — Reservas</title>
+  <meta name="description" content="Barbearia Prime Studio — estilo, precisão e confiança em cada corte. Reserve seu horário." />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              DEFAULT: '#b3923b', /* dourado */
+              dark: '#8a6f2e'
+            },
+            charcoal: '#111213'
+          },
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Font Awesome (icons) -->
+  <script src="https://kit.fontawesome.com/a2d9d6f8b7.js" crossorigin="anonymous"></script>
+  <style>
+    /* Pequenas customizações */
+    .bg-hero{ background-image: url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=2a1d9f2b6f7d3e2f1a8c9d4b5c6e7a8b'); background-size: cover; background-position: center; }
+    .glass { backdrop-filter: blur(6px); background-color: rgba(255,255,255,0.03); }
+  </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-100">
+  <!-- NAVBAR -->
+  <header class="fixed w-full z-40 bg-black/40 glass">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-md bg-brand flex items-center justify-center text-charcoal font-bold">BP</div>
+        <span class="text-white font-semibold">Barbearia Prime Studio</span>
+      </a>
+      <nav class="hidden md:flex gap-6 items-center text-sm">
+        <a href="#home" class="hover:text-brand">Início</a>
+        <a href="#services" class="hover:text-brand">Serviços</a>
+        <a href="#gallery" class="hover:text-brand">Galeria</a>
+        <a href="#reserve" class="hover:text-brand">Reservar</a>
+        <a href="#contact" class="hover:text-brand">Contato</a>
+      </nav>
+      <div class="md:hidden text-white">
+        <button id="btn-menu" aria-label="Abrir menu"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="min-h-screen pt-20 bg-hero flex items-center">
+    <div class="max-w-6xl mx-auto px-4 py-24 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+      <div class="text-left">
+        <h1 class="text-4xl md:text-5xl font-bold leading-tight text-white">Estilo, precisão e confiança em cada corte.</h1>
+        <p class="mt-4 text-gray-200">Agende seu horário e experimente um atendimento premium com profissionais especializados. Promoções semanais para novos clientes.</p>
+        <div class="mt-6 flex gap-4">
+          <a href="#reserve" class="px-6 py-3 bg-brand text-charcoal font-semibold rounded-lg shadow hover:bg-brand-dark transition">Reservar horário agora</a>
+          <a href="#gallery" class="px-6 py-3 border border-white/20 rounded-lg text-white hover:bg-white/5 transition">Ver cortes</a>
+        </div>
+        <div class="mt-6 text-sm text-gray-300">Aberto: Ter–Sáb 09:00–20:00 • Atendimento com hora marcada</div>
+      </div>
+      <div class="hidden md:block">
+        <!-- Espaço para imagem complementar -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-20 bg-black">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold text-white">Nossos Serviços</h2>
+      <p class="mt-2 text-gray-300">Cortes modernos, barba premium e tratamentos exclusivos.</p>
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-white/5 p-6 rounded-xl hover:shadow-lg transition transform hover:-translate-y-1">
+          <div class="text-4xl">✂️</div>
+          <h3 class="mt-4 font-semibold text-white">Corte moderno</h3>
+          <p class="mt-2 text-gray-300 text-sm">Cortes com técnica atualizada, modelagem e acabamento.</p>
+        </article>
+        <article class="bg-white/5 p-6 rounded-xl hover:shadow-lg transition transform hover:-translate-y-1">
+          <div class="text-4xl">🧔</div>
+          <h3 class="mt-4 font-semibold text-white">Barba premium</h3>
+          <p class="mt-2 text-gray-300 text-sm">Barba com design, navalha e finalização personalizada.</p>
+        </article>
+        <article class="bg-white/5 p-6 rounded-xl hover:shadow-lg transition transform hover:-translate-y-1">
+          <div class="text-4xl">✨</div>
+          <h3 class="mt-4 font-semibold text-white">Pacotes & tratamentos</h3>
+          <p class="mt-2 text-gray-300 text-sm">Hidratação, coloração e pacotes mensais com desconto.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="py-16 bg-gray-900">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold text-white">Galeria de cortes</h2>
+      <p class="mt-2 text-gray-300">Antes & depois — inspiração para seu próximo visual.</p>
+      <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+        <!-- 8 imagens de exemplo Unsplash -->
+        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=9a3e5b8d9b6c" alt="corte1" class="w-full h-40 object-cover rounded-md hover:scale-105 transition" />
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=2a1d9f2b6f7d" alt="corte2" class="w-full h-40 object-cover rounded-md hover:scale-105 transition" />
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=3b6f2a1a4d5c" alt="corte3" class="w-full h-40 object-cover rounded-md hover:scale-105 transition" />
+        <img src="https://images.unsplash.com/photo-1548544146-6f0f0b3c0d9d?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=7c2a1b3c4d5e" alt="corte4" class="w-full h-40 object-cover rounded-md hover:scale-105 transition" />
+        <img src="https://images.unsplash.com/photo-1520975913181-26d6b6a1f8f4?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1d2c3b4a5e6f" alt="corte5" class="w-full h-40 object-cover rounded-md hover:scale-105 transition" />
+        <img src="https://images.unsplash.com/photo-1508669232496-9d6f1b0b5b2a?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=6b5a4c3d2e1f" alt="corte6" class="w-full h-40 object-cover rounded-md hover:scale-105 transition" />
+        <img src="https://images.unsplash.com/photo-1519741491787-7f6e9b0b8a5c?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=5a4b3c2d1e0f" alt="corte7" class="w-full h-40 object-cover rounded-md hover:scale-105 transition" />
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=4f3e2d1c0b9a" alt="corte8" class="w-full h-40 object-cover rounded-md hover:scale-105 transition" />
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVE -->
+  <section id="reserve" class="py-16 bg-gray-800">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold text-white">Reservar horário</h2>
+      <p class="mt-2 text-gray-300">Preencha os dados abaixo e nossa equipe confirmará seu horário.</p>
+
+      <form id="reserveForm" action="https://formspree.io/f/REPLACE_WITH_YOUR_FORM_ID" method="POST" class="mt-8 bg-white/5 p-6 rounded-lg text-left">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <label class="block">
+            <span class="text-sm text-gray-200">Nome</span>
+            <input name="name" required class="mt-1 block w-full rounded-md p-2 bg-black/30 border border-white/10 text-white" />
+          </label>
+          <label class="block">
+            <span class="text-sm text-gray-200">Telefone (WhatsApp)</span>
+            <input name="phone" required class="mt-1 block w-full rounded-md p-2 bg-black/30 border border-white/10 text-white" />
+          </label>
+          <label class="block md:col-span-2">
+            <span class="text-sm text-gray-200">E-mail</span>
+            <input name="email" type="email" required class="mt-1 block w-full rounded-md p-2 bg-black/30 border border-white/10 text-white" />
+          </label>
+          <label class="block">
+            <span class="text-sm text-gray-200">Data</span>
+            <input name="date" type="date" required class="mt-1 block w-full rounded-md p-2 bg-black/30 border border-white/10 text-white" />
+          </label>
+          <label class="block">
+            <span class="text-sm text-gray-200">Horário</span>
+            <input name="time" type="time" required class="mt-1 block w-full rounded-md p-2 bg-black/30 border border-white/10 text-white" />
+          </label>
+          <label class="block md:col-span-2">
+            <span class="text-sm text-gray-200">Serviço</span>
+            <select name="service" required class="mt-1 block w-full rounded-md p-2 bg-black/30 border border-white/10 text-white">
+              <option value="Corte moderno">Corte moderno</option>
+              <option value="Barba premium">Barba premium</option>
+              <option value="Pacote completo">Pacote completo</option>
+            </select>
+          </label>
+        </div>
+        <div class="mt-4 text-right">
+          <button type="submit" class="px-6 py-3 bg-brand text-charcoal font-semibold rounded-lg shadow hover:bg-brand-dark">Enviar reserva</button>
+        </div>
+        <div id="formMsg" class="mt-4 text-sm text-green-400 hidden">Seu horário foi solicitado com sucesso! Em breve confirmaremos via WhatsApp.</div>
+      </form>
+
+      <p class="mt-6 text-gray-400 text-sm">Obs: substitua <code>REPLACE_WITH_YOUR_FORM_ID</code> pelo ID do seu formulário no Formspree para receber e-mails com as reservas.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-12 bg-black">
+    <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+      <div>
+        <h3 class="text-2xl font-bold text-white">Contato</h3>
+        <p class="mt-2 text-gray-300">Endereço: Rua Exemplo, 123 — Centro, Manaus • Tel: (92) 99999-9999</p>
+        <p class="mt-2 text-gray-300">Horário: Ter–Sáb 09:00–20:00</p>
+        <div class="mt-4 flex gap-3">
+          <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-facebook"></i></a>
+        </div>
+      </div>
+      <div>
+        <iframe title="mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.1234567890123!2d-60.021231!3d-3.101234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sBarbearia%20Prime!5e0!3m2!1spt-BR!2sbr!4v0000000000000" width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-6 bg-gray-900 text-center">
+    <div class="max-w-6xl mx-auto px-4 text-gray-400">© 2025 | Desenvolvido por Mestre Rodrigo | IA Web Studio</div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <!-- Substitua o número abaixo por seu número no formato internacional sem sinais: ex: 5592999999999 -->
+  <a id="whatsappFloat" href="https://wa.me/5592999999999?text=Olá%20Barbearia%20Prime!%20Quero%20reservar%20um%20horário" target="_blank" class="fixed right-5 bottom-5 z-50 bg-green-600 p-4 rounded-full shadow-lg" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp text-white text-xl"></i>
+  </a>
+
+  <script>
+    // MOBILE MENU
+    const btnMenu = document.getElementById('btn-menu');
+    btnMenu?.addEventListener('click', ()=>{
+      alert('Implemente aqui seu menu mobile ou utilize componente off-canvas.');
+    });
+
+    // SMOOTH SCROLL
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+      })
+    })
+
+    // FORM SUBMIT with fetch to Formspree and confirmation
+    const form = document.getElementById('reserveForm');
+    const formMsg = document.getElementById('formMsg');
+    form.addEventListener('submit', async (e)=>{
+      e.preventDefault();
+      const data = new FormData(form);
+      const action = form.getAttribute('action');
+      try{
+        const res = await fetch(action, {
+          method: 'POST',
+          body: data,
+          headers: { 'Accept': 'application/json' }
+        });
+        if(res.ok){
+          form.reset();
+          formMsg.classList.remove('hidden');
+        } else {
+          alert('Houve um erro ao enviar. Verifique seu endpoint do Formspree.');
+        }
+      }catch(err){
+        console.error(err);
+        alert('Erro ao enviar. Verifique a conexão e o endpoint.');
+      }
+    });
+
+    // Simple intersection observer for fade-in
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(entry => {
+        if(entry.isIntersecting) entry.target.classList.add('opacity-100','translate-y-0');
+      })
+    },{threshold:0.15});
+    document.querySelectorAll('section').forEach(s=>{
+      s.classList.add('opacity-0','translate-y-6','transition','duration-700');
+      io.observe(s);
+    });
+  </script>
+
+  <!--
+    INSTRUÇÕES RÁPIDAS:
+    1) Substitua REPLACE_WITH_YOUR_FORM_ID pelo seu ID do Formspree (ex: https://formspree.io/f/mayvlrqq).
+    2) Substitua o link do WhatsApp com seu número em formato internacional (ex: wa.me/5592XXXXXXXX).
+    3) Atualize o iframe do Google Maps com o embed do seu endereço real.
+    4) Troque imagens do Unsplash pelas fotos do cliente.
+    5) Para deploy: coloque este arquivo em um repositório GitHub e conecte ao Vercel ou Netlify.
+  -->
+</body>
+</html>
